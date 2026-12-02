@@ -35,4 +35,4 @@ I used Generative AI as a supporting tool throughout these projects to understan
 
 ## Link to the Project Notebooks
 
-[View All Project Notebooks on Google Drive](PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_LINK_HERE)
+Google Drive Link : https://drive.google.com/drive/folders/1uSS6ZLDpgJg_NA8rTpZxfadiKbfM-zBk?usp=sharing
